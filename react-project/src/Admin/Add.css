@@ -1,0 +1,48 @@
+.order-container {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 15px;
+  
+}
+
+.order-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-family: "Libartinus Mono";
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.confirm-btn {
+  background-color: #e69b11;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  width: 100%;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.confirm-btn:hover {
+  background-color: #009400bb;
+}
